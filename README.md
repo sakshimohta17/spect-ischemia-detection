@@ -7,7 +7,7 @@ Poster presented at the Carnegie Mellon University Biomedical Engineering Forum 
 
 We trained convolutional neural networks (CNNs) to classify stress–rest SPECT myocardial perfusion imaging (MPI) studies as **normal** or **abnormal** (ischemia and/or infarction). We compared a ResNet18 model using transfer learning with a custom CNN trained from scratch. We used Grad-CAM to inspect which heart regions informed each prediction.
 
-**Why it matters:** coronary artery disease (CAD) is a leading cause of death worldwide. SPECT MPI is a standard non-invasive test for it, but reading the scans depends on the person interpreting them. Artifacts can cause false positives, and subtle ischemia can be missed.
+**Why it matters:** Coronary artery disease (CAD) is a leading cause of death worldwide. SPECT MPI is a standard non-invasive test for it, but reading the scans depends on the person interpreting them. Artifacts can cause false positives, and subtle ischemia can be missed.
 
 ---
 
