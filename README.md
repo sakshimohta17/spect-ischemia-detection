@@ -110,8 +110,8 @@ Python · PyTorch · torchvision · scikit-learn · OpenCV · NumPy · Matplotli
 
 ## Authors
 
-- **Flossie Zhang:** [add your contributions]
-- **Sakshi Mohta:** [add your contributions, e.g. ResNet18 transfer learning, Grad-CAM analysis, evaluation, Hugging Face demo]
+- **Flossie Zhang:** [Res-Net18 and Custom CNN]
+- **Sakshi Mohta:** [Grad-CAM analysis, evaluation, Hugging Face demo]
 
 ## Citation
 
