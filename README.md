@@ -5,9 +5,9 @@ Poster presented at the Carnegie Mellon University Biomedical Engineering Forum 
 
 **Live demo:** https://sakshim17-spect-mpi-classifier.hf.space
 
-We trained convolutional neural networks (CNNs) to classify stress–rest SPECT myocardial perfusion imaging (MPI) studies as **normal** or **abnormal** (ischemia and/or infarction). We compared a ResNet18 model using transfer learning with a custom CNN trained from scratch. We used Grad-CAM to inspect which heart regions informed each prediction.
+We trained convolutional neural networks (CNNs) to classify stress–rest SPECT myocardial perfusion imaging (MPI) studies as **normal** or **abnormal** (ischemia and/or infarction). We compared a transfer-learning ResNet18 model with a custom CNN trained from scratch. We used Grad-CAM to inspect which heart regions informed each prediction.
 
-**Why it matters:** Coronary artery disease (CAD) is a leading cause of death worldwide. SPECT MPI is a standard non-invasive test for it, but reading the scans depends on the person interpreting them. Artifacts can cause false positives, and subtle ischemia can be missed.
+**Why it matters:** Coronary artery disease (CAD) is a leading cause of death worldwide. SPECT MPI is a standard non-invasive test, but interpreting scans depends on the person doing the reading. Artifacts can cause false positives, and subtle ischemia can be missed.
 
 ---
 
@@ -31,11 +31,7 @@ ResNet18, by class:
 
 - The model caught **24 of 25 abnormal studies** (96% recall). It is better at flagging disease than at clearing normal scans.
 - Normal-case recall was lower (57.1%), so the model tends to over-predict "abnormal". With only 192 studies and a 150/42 class imbalance, the training and validation loss curves also showed overfitting.
-
-<!-- Point these to your actual image files in results/ -->
-![Confusion matrix](results/confusion_matrix.png)
-![Training and validation loss](results/loss_curves.png)
-![Grad-CAM example](results/gradcam_example.png)
+- 
 
 *Grad-CAM heatmap for an abnormal case, predicted abnormal with probability 0.97.*
 
@@ -103,7 +99,7 @@ Python · PyTorch · torchvision · scikit-learn · OpenCV · NumPy · Matplotli
 
 ## Limitations and next steps
 
-- Small, single-source, imbalanced dataset (192 studies)
+- Small, single-source, imbalanced dataset (192 scans)
 - Validate externally on larger, multi-center data across hospitals and scanners
 - Separate ischemia from infarction, and localize defects to specific coronary vessels
 - Explore explainability methods beyond Grad-CAM
