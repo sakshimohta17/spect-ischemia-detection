@@ -1,4 +1,4 @@
-# Deep Learning Detection of Ischemia in SPECT Myocardial Perfusion Scans
+# CNN-Based Detection of Ischemia in SPECT Myocardial Perfusion Scans
 
 **BENG 280C, UC San Diego (Spring 2026) · Flossie Zhang and Sakshi Mohta**
 Poster presented at the Carnegie Mellon University Biomedical Engineering Forum 2026
